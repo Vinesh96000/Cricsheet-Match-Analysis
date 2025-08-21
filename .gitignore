@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Database file
+cricsheet.db
+
+# CSV data files
+csv_for_powerbi/
+
+# Zipped data files
+zip_files/
+unzipped_data/
+
+# Plots folder
+plots/
